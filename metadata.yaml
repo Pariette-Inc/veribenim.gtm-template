@@ -1,6 +1,13 @@
 homepage: "https://veribenim.com"
-documentation: "https://veribenim.com/docs/gtm-consent-mode"
+documentation: "https://veribenim.com/documents/google-consent-mode-en"
 versions:
+  - sha: 673212bb62c5b28b8fb3d2acdb2857462d34af1b
+    changeNotes: |
+      Permission and reliability fixes.
+      - Fixed the storage read permission (localStorage.getItem)
+      - Handshake so consent given before the tag loads is not missed
+      - Removed the IAB TCF claim from the description
+      - Added template tests
   - sha: 119b4561580954e49718b747c706a228af84e333
     changeNotes: |
       Initial release — Google Consent Mode v2 integration.
